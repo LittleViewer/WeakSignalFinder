@@ -75,4 +75,5 @@ class log:
     def __init__(self):
         import libCore.config_tool_class as ctC;self.obj_class_router = routerClassPackage.routerFunctionPipe(ctC.config_toml_tool().key_return("parameter","start_file","global_program"))
         self.date = datetime.datetime.now()
+        self.job_id = "not-generated"
         
